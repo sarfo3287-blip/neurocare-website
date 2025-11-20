@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Neurocare Services – Neurology Clinic in Kumasi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Neurocare Services – Specialist neurology clinic in Kumasi for all types of neurological problems.">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      line-height: 1.6;
+      color: #1f2933;
+      background-color: #f5f7fa;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      font-size: 0.95rem;
+    }
+
+    .btn-primary {
+      background: #0f766e;
+      color: #fff;
+      box-shadow: 0 10px 25px rgba(15, 118, 110, 0.2);
+    }
+
+    .btn-primary:hover {
+      background: #115e59;
+      transform: translateY(-1px);
+      box-shadow: 0 14px 30px rgba(15, 118, 110, 0.3);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #0f766e;
+      border: 1px solid #0f766e;
+    }
+
+    .btn-outline:hover {
+      background: #e0f2f1;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    h1, h2, h3 {
+      color: #0b1120;
+      font-weight: 600;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-title h2 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title p {
+      color: #6b7280;
+      font-size: 0.95rem;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(245, 247, 250, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #0f766e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .clinic-name {
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+
+    .clinic-tagline {
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: #4b5563;
+    }
+
+    .nav-links a:hover {
+      color: #0f766e;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+    }
+
+    .nav-phone {
+      font-weight: 500;
+      color: #0f172a;
+    }
+
+    /* Hero */
+    #hero {
+      padding: 4rem 0 3rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: #ecfdf5;
+      color: #047857;
+      font-size: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+    }
+
+    .hero-title {
+      font-size: 2.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title span {
+      color: #0f766e;
+    }
+
+    .hero-text {
+      color: #4b5563;
+      font-size: 0.98rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-mini {
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    .hero-mini strong {
+      color: #0b1120;
+    }
+
+    .hero-card {
+      background: #fff;
+      border-radius: 1.25rem;
+      padding: 1.5rem;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    .hero-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .stat {
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1rem;
+      color: #111827;
+      margin-bottom: 0.25rem;
+    }
+
+    .hero-card-note {
+      font-size: 0.75rem;
+      color: #9ca3af;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .pill-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .pill-list li {
+      background: #e0f2fe;
+      color: #1d4ed8;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+    }
+
+    .about-highlight {
+      background: #ecfdf5;
+      padding: 1rem;
+      border-radius: 1rem;
+      font-size: 0.85rem;
+      color: #166534;
+      margin-top: 1rem;
+    }
+
+    /* Services */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 1.25rem;
+      padding: 1.5rem;
+      box-shadow: 0 12px 25px rgba(15, 23, 42, 0.06);
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    .chip {
+      display: inline-block;
+      font-size: 0.72rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      margin-bottom: 0.6rem;
+    }
+
+    /* Doctors */
+    .doctors-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .doctor-card {
+      background: #fff;
+      border-radius: 1.25rem;
+      padding: 1.25rem;
+      text-align: center;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .doctor-avatar {
+      width: 70px;
+      height: 70px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #0f766e, #22c55e);
+      margin: 0 auto 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ecfdf5;
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    .doctor-name {
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+      font-size: 0.95rem;
+    }
+
+    .doctor-role {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-bottom: 0.4rem;
+    }
+
+    .doctor-meta {
+      font-size: 0.75rem;
+      color: #9ca3af;
+    }
+
+    /* Hours & contact */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .info-box {
+      background: #fff;
+      border-radius: 1.25rem;
+      padding: 1.5rem;
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.05);
+      margin-bottom: 1.5rem;
+    }
+
+    .info-box h3 {
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    .hours-table tr + tr {
+      border-top: 1px dashed #e5e7eb;
+    }
+
+    .hours-table td {
+      padding: 0.35rem 0;
+    }
+
+    .hours-day {
+      font-weight: 500;
+      color: #111827;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .info-label {
+      font-weight: 500;
+      color: #4b5563;
+    }
+
+    .info-value {
+      color: #111827;
+      text-align: right;
+    }
+
+    .map-placeholder {
+      background: linear-gradient(135deg, #e0f2fe, #fef9c3);
+      border-radius: 1.25rem;
+      padding: 1.25rem;
+      font-size: 0.85rem;
+      color: #1f2937;
+    }
+
+    /* Appointment form */
+    .form-card {
+      background: #fff;
+      border-radius: 1.25rem;
+      padding: 1.5rem;
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.06);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .form-group {
+      font-size: 0.8rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: #4b5563;
+      font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      border-radius: 0.75rem;
+      border: 1px solid #d1d5db;
+      padding: 0.55rem 0.7rem;
+      font-family: inherit;
+      font-size: 0.85rem;
+      outline: none;
+      transition: border 0.15s ease, box-shadow 0.15s ease;
+      background: #f9fafb;
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: #0f766e;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+      background: #ffffff;
+    }
+
+    .form-footer {
+      margin-top: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.75rem;
+      color: #6b7280;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid #e5e7eb;
+      padding: 1.5rem 0 2rem;
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .footer-links a {
+      color: #6b7280;
+    }
+
+    .footer-links a:hover {
+      color: #0f766e;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .cards-grid,
+      .doctors-grid,
+      .info-grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        position: static;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero-grid {
+        gap: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Nav -->
+  <header>
+    <div class="container nav">
+      <div class="nav-left">
+        <div class="logo-circle">N</div>
+        <div>
+          <div class="clinic-name">Neurocare Services</div>
+          <div class="clinic-tagline">Specialist Neurology Clinic – Kumasi</div>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctor</a>
+        <a href="#appointments">Appointments</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <span class="nav-phone">📞 024 344 8464</span>
+        <a href="#appointments" class="btn btn-primary">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Specialist care for all neurological problems
+        </div>
+        <h1 class="hero-title">
+          Expert <span>brain & nerve</span> care in Kumasi.
+        </h1>
+        <p class="hero-text">
+          Neurocare Services is a private neurology clinic led by
+          <strong>Prof. Fred Stephen Sarfo</strong>, providing specialist care
+          for patients with stroke, epilepsy, headaches, neuropathies and all
+          types of neurological problems.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#appointments" class="btn btn-primary">Book an Appointment</a>
+          <a href="https://wa.me/233243448464" class="btn btn-outline" target="_blank">
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <p class="hero-mini">
+          <strong>Location:</strong> Kumasi, Ghana •
+          <strong>Hours:</strong> 12:00pm – 8:00pm
+        </p>
+      </div>
+
+      <div>
+        <div class="hero-card">
+          <h3>Why patients choose Neurocare</h3>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>Specialist-led</strong>
+              neurology consultations
+            </div>
+            <div class="stat">
+              <strong>All neurological</strong>
+              conditions assessed & managed
+            </div>
+            <div class="stat">
+              <strong>Individualised</strong>
+              treatment & follow-up plans
+            </div>
+            <div class="stat">
+              <strong>Calm, private</strong>
+              clinic environment
+            </div>
+          </div>
+          <p class="hero-card-note">
+            *For medical emergencies, please go to the nearest major hospital
+            or call the national emergency number.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container about-grid">
+      <div>
+        <div class="section-title" style="text-align:left;margin-bottom:1.5rem;">
+          <h2>About Neurocare Services</h2>
+          <p>Specialist neurology care for patients in Kumasi and beyond.</p>
+        </div>
+        <p style="font-size:0.95rem;color:#4b5563;margin-bottom:0.75rem;">
+          Neurocare Services is a dedicated neurology clinic in Kumasi led by
+          <strong>Professor Fred Stephen Sarfo</strong>, a highly experienced
+          neurologist committed to improving the lives of patients with
+          neurological diseases.
+        </p>
+        <p style="font-size:0.95rem;color:#4b5563;">
+          The clinic provides careful assessment, diagnosis and long-term
+          management of a wide range of brain and nerve conditions in a quiet,
+          professional and patient-centred setting.
+        </p>
+
+        <ul class="pill-list">
+          <li>Stroke</li>
+          <li>Epilepsy & seizures</li>
+          <li>Headache & migraine</li>
+          <li>Peripheral neuropathy</li>
+          <li>Movement disorders</li>
+          <li>Cognitive disorders</li>
+        </ul>
+
+        <div class="about-highlight">
+          We welcome referrals and self-referrals for all types of neurological
+          problems, and we work closely with families to support long-term care.
+        </div>
+      </div>
+
+      <div>
+        <div class="info-box">
+          <h3>Quick information</h3>
+          <div class="info-row">
+            <span class="info-label">Clinic name</span>
+            <span class="info-value">Neurocare Services</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Location</span>
+            <span class="info-value">Kumasi, Ghana</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Phone</span>
+            <span class="info-value">024 344 8464</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">WhatsApp</span>
+            <span class="info-value">+233 24 344 8464</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Email</span>
+            <span class="info-value">info@neurocareservices.com</span>
+          </div>
+        </div>
+        <div class="info-box">
+          <h3>Who we see</h3>
+          <p style="font-size:0.85rem;color:#4b5563;">
+            We see adults and older teenagers with:
+          </p>
+          <p style="font-size:0.85rem;color:#4b5563;margin-top:0.3rem;">
+            • Stroke or TIA<br/>
+            • Epilepsy and seizures<br/>
+            • Weakness, numbness or tingling<br/>
+            • Memory and cognitive problems<br/>
+            • Chronic headaches or dizziness<br/>
+            • Any other neurological concern
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our services</h2>
+        <p>Specialist care for all types of neurological problems.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card">
+          <span class="chip">Consultation</span>
+          <h3>Neurology consultation</h3>
+          <p>
+            Detailed assessment of symptoms such as weakness, seizures,
+            headaches, tremor, memory changes and other neurological complaints.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="chip">Stroke & epilepsy</span>
+          <h3>Stroke & seizure clinics</h3>
+          <p>
+            Ongoing review, medication adjustment and counselling for patients
+            with stroke, epilepsy and related conditions.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="chip">Follow-up</span>
+          <h3>Long-term care</h3>
+          <p>
+            Regular follow-up for chronic neurological conditions with
+            personalised treatment plans and monitoring.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="chip">Diagnostics</span>
+          <h3>Investigations & referrals</h3>
+          <p>
+            Guidance on neuroimaging and other tests, and referral to
+            appropriate centres where required.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="chip">Counselling</span>
+          <h3>Patient & family education</h3>
+          <p>
+            Clear explanations of diagnosis, medications and lifestyle
+            measures to support recovery and quality of life.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="chip">Comprehensive</span>
+          <h3>All neurological problems</h3>
+          <p>
+            We welcome patients with all types of neurological problems for
+            specialist evaluation and advice.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctor -->
+  <section id="doctors">
+    <div class="container">
+      <div class="section-title">
+        <h2>Meet the neurologist</h2>
+        <p>Specialist care led by an experienced professor of neurology.</p>
+      </div>
+
+      <div class="doctors-grid">
+        <div class="doctor-card">
+          <div class="doctor-avatar">FS</div>
+          <div class="doctor-name">Prof. Fred Stephen Sarfo</div>
+          <div class="doctor-role">Neurologist</div>
+          <div class="doctor-meta">
+            Professor of Neurology with many years of experience in diagnosing
+            and managing stroke, epilepsy and a wide range of neurological
+            disorders.
+          </div>
+        </div>
+
+        <!-- Optional empty cards for future team members -->
+        <div class="doctor-card">
+          <div class="doctor-avatar">NC</div>
+          <div class="doctor-name">Neurocare Team</div>
+          <div class="doctor-role">Clinic staff</div>
+          <div class="doctor-meta">
+            Friendly and professional staff providing support with booking,
+            documentation and patient care.
+          </div>
+        </div>
+
+        <div class="doctor-card">
+          <div class="doctor-avatar">NC</div>
+          <div class="doctor-name">Visiting specialists</div>
+          <div class="doctor-role">Collaborating doctors</div>
+          <div class="doctor-meta">
+            Where necessary, care is coordinated with other specialists
+            and hospitals for advanced investigations.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointments -->
+  <section id="appointments">
+    <div class="container info-grid">
+      <div>
+        <div class="section-title" style="text-align:left;margin-bottom:1.5rem;">
+          <h2>Book an appointment</h2>
+          <p>Fill in your details and the clinic will contact you to confirm.</p>
+        </div>
+
+        <div class="form-card">
+          <form>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Full name</label>
+                <input id="name" type="text" placeholder="e.g. Adjoa Mensah" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone number</label>
+                <input id="phone" type="tel" placeholder="e.g. 024 344 8464" required />
+              </div>
+              <div class="form-group">
+                <label for="date">Preferred date</label>
+                <input id="date" type="date" />
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred time</label>
+                <input id="time" type="time" />
+              </div>
+              <div class="form-group">
+                <label for="service">Type of visit</label>
+                <select id="service">
+                  <option>New neurology consultation</option>
+                  <option>Review / follow-up</option>
+                  <option>Stroke / epilepsy clinic</option>
+                  <option>Headache / migraine</option>
+                  <option>Other neurological problem</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Main complaint (optional)</label>
+                <textarea id="message" placeholder="Short description of your symptoms or question"></textarea>
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">
+                Submit request
+              </button>
+              <p>
+                A member of the Neurocare team will call or message you
+                within working hours (12:00pm – 8:00pm).
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div id="contact">
+        <div class="info-box">
+          <h3>Opening hours</h3>
+          <table class="hours-table">
+            <tr>
+              <td class="hours-day">Monday – Saturday</td>
+              <td>12:00pm – 8:00pm</td>
+            </tr>
+            <tr>
+              <td class="hours-day">Sunday & Holidays</td>
+              <td>By appointment</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="info-box">
+          <h3>Contact & location</h3>
+          <div class="info-row">
+            <span class="info-label">Phone</span>
+            <span class="info-value">024 344 8464</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">WhatsApp</span>
+            <span class="info-value">+233 24 344 8464</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Email</span>
+            <span class="info-value">info@neurocareservices.com</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Address</span>
+            <span class="info-value">Kumasi, Ghana</span>
+          </div>
+        </div>
+
+        <div class="map-placeholder">
+          <strong>Map / directions</strong>
+          <p style="margin-top:0.35rem;font-size:0.8rem;">
+            You can embed a Google Maps link to the clinic here once you have
+            the exact location, or describe directions (e.g. nearby landmarks).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-flex">
+      <div>© <span id="year"></span> Neurocare Services. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#hero">Back to top</a>
+        <a href="#services">Services</a>
+        <a href="#appointments">Book</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
